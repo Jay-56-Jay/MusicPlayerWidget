@@ -8,7 +8,7 @@ nix develop
 ./run-widget.sh
 ```
 
-## Keep running after IntelliJ closes
+## Keep running after your IDE closes
 Run once from this project directory:
 ```bash
 ./install-user-service.sh
