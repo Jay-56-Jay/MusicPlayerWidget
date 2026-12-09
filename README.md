@@ -1,6 +1,8 @@
 # Music Player Desktop Widget
 
-Local music player for NixOS + COSMIC + Wayland. Music is read from `~/Desktop/Music` and its subfolders.
+Local music player for NixOS + COSMIC + Wayland.
+Also works on Hyprland, and Caelestia. 
+Music is read from `~/Desktop/Music` and its subfolders.
 
 ## Run manually
 Download the code from here, and unzip it in a directory of your choosing. 
