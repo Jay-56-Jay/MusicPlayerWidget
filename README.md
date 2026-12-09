@@ -9,7 +9,6 @@ Download the code from here, and unzip it in a directory of your choosing.
 CD into the directory you chose, and run the following. 
 ```bash
 nix develop
-./run-widget.sh
 ./install-user-service.sh
 ```
 This installs and starts a systemd user service independent of your terminal.
