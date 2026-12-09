@@ -3,17 +3,16 @@
 Local music player for NixOS + COSMIC + Wayland. Music is read from `~/Desktop/Music` and its subfolders.
 
 ## Run manually
+Download the code from here, and unzip it in a directory of your choosing. 
+CD into the directory you chose, and run the following. 
 ```bash
 nix develop
 ./run-widget.sh
-```
-
-## Keep running after IntelliJ closes
-Run once from this project directory:
-```bash
 ./install-user-service.sh
 ```
-This installs and starts a systemd user service independent of IntelliJ's terminal.
+This installs and starts a systemd user service independent of your terminal.
+A folder should appear on your desktop to put your music in. 
+Put the MP3 files for the songs of your choosing into this folder. 
 
 Stop it:
 ```bash
